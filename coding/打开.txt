@@ -1,0 +1,4 @@
+conda activate cs593rl
+
+cd D:\aaaapu26fall\weisun\coding
+jupyter notebook
